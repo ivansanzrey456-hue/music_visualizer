@@ -131,6 +131,6 @@ MIT © 2024 — Libre para uso personal y comercial.
 
 # Music Visualizer
 
-🌐 Demo en vivo:
+## 🌐 Demo en vivo:
 
-https://ivansanzrey456-hue.github.io/music_visualizer/
+- [Vizualizador en tiempo real](https://ivansanzrey456-hue.github.io/music_visualizer/) 
