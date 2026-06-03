@@ -114,6 +114,9 @@ const count = 128; // Número de barras en modo "Barras"
 
 ---
 
+
+
+
 ## 📄 Licencia
 
 MIT © 2024 — Libre para uso personal y comercial.
@@ -125,3 +128,9 @@ MIT © 2024 — Libre para uso personal y comercial.
 - [Web Audio API — MDN](https://developer.mozilla.org/en-US/docs/Web/API/Web_Audio_API)
 - [AnalyserNode — MDN](https://developer.mozilla.org/en-US/docs/Web/API/AnalyserNode)
 - [Canvas API — MDN](https://developer.mozilla.org/en-US/docs/Web/API/Canvas_API)
+
+# Music Visualizer
+
+🌐 Demo en vivo:
+
+https://ivansanzrey456-hue.github.io/music_visualizer/
