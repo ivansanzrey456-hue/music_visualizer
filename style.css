@@ -1,0 +1,93 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #0d0d1a;
+  --surface: #16162a;
+  --border: rgba(255,255,255,0.1);
+  --text: #e8e8f0;
+  --muted: #8888aa;
+  --accent: #7F77DD;
+  --green: #1D9E75;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: system-ui, -apple-system, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2rem 1rem;
+}
+
+header { text-align: center; margin-bottom: 1.5rem; }
+header h1 { font-size: 2rem; font-weight: 600; letter-spacing: -0.5px; }
+.subtitle { color: var(--muted); font-size: 0.95rem; margin-top: 4px; }
+
+main { width: 100%; max-width: 700px; display: flex; flex-direction: column; align-items: center; gap: 12px; }
+
+.controls, .modes {
+  display: flex; flex-wrap: wrap; gap: 8px; justify-content: center;
+}
+
+button, .file-label {
+  padding: 8px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text);
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+button:hover, .file-label:hover { background: #222240; border-color: var(--accent); }
+button.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+.file-label input { display: none; }
+
+.mode-btn { padding: 6px 14px; font-size: 13px; color: var(--muted); }
+.mode-btn.active { background: var(--green); border-color: var(--green); color: #fff; }
+
+#status { font-size: 13px; color: var(--muted); min-height: 18px; }
+
+canvas {
+  width: 100%;
+  max-width: 700px;
+  height: 300px;
+  border-radius: 12px;
+  border: 1px solid var(--border);
+  display: block;
+}
+
+.vol-row {
+  display: flex; align-items: center; gap: 10px;
+  font-size: 13px; color: var(--muted);
+}
+.vol-row input { width: 130px; accent-color: var(--accent); }
+.vol-row span { min-width: 28px; color: var(--text); font-weight: 500; }
+
+.stats {
+  display: flex; gap: 10px; flex-wrap: wrap; justify-content: center;
+}
+.stat {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 8px 20px;
+  text-align: center;
+  min-width: 90px;
+}
+.stat-label { display: block; font-size: 11px; color: var(--muted); margin-bottom: 2px; }
+.stat-val { font-size: 20px; font-weight: 500; color: var(--text); }
+
+.hint { font-size: 12px; color: var(--muted); }
+
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #f4f4f8;
+    --surface: #ffffff;
+    --border: rgba(0,0,0,0.1);
+    --text: #111122;
+    --muted: #666680;
+  }
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎵 Music Visualizer — Web Audio API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>🎵 Music Visualizer</h1>
+    <p class="subtitle">Visualizador de música en tiempo real con Web Audio API</p>
+  </header>
+
+  <main>
+    <section class="controls">
+      <button id="btn-mic">🎙️ Micrófono</button>
+      <label class="file-label">
+        🎵 Subir audio
+        <input type="file" id="file-input" accept="audio/*">
+      </label>
+      <button id="btn-stop" style="display:none">⏹ Detener</button>
+    </section>
+
+    <section class="modes">
+      <button class="mode-btn active" data-mode="bars">Barras</button>
+      <button class="mode-btn" data-mode="wave">Onda</button>
+      <button class="mode-btn" data-mode="circle">Círculo</button>
+      <button class="mode-btn" data-mode="spectrogram">Espectrograma</button>
+    </section>
+
+    <p id="status">Selecciona una fuente de audio para comenzar</p>
+
+    <canvas id="vis-canvas"></canvas>
+
+    <div class="vol-row">
+      <label for="vol-slider">🔊 Sensibilidad</label>
+      <input type="range" id="vol-slider" min="1" max="5" step="0.1" value="2">
+      <span id="vol-val">2.0</span>
+    </div>
+
+    <div class="stats">
+      <div class="stat">
+        <span class="stat-label">Volumen</span>
+        <span class="stat-val" id="s-vol">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Graves</span>
+        <span class="stat-val" id="s-bass">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Medios</span>
+        <span class="stat-val" id="s-mid">0</span>
+      </div>
+      <div class="stat">
+        <span class="stat-label">Agudos</span>
+        <span class="stat-val" id="s-high">0</span>
+      </div>
+    </div>
+
+    <p class="hint">💡 Tip: usa audífonos para evitar retroalimentación con el micrófono</p>
+  </main>
+
+  <script src="visualizer.js"></script>
+</body>
+</html>
